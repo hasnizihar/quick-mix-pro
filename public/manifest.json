@@ -1,0 +1,22 @@
+{
+  "name": "QuickMix Pro",
+  "short_name": "QuickMix",
+  "description": "BRE-based concrete mix design calculator. Calculate cement, water, and aggregate proportions using the BR 331 method.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060a14",
+  "theme_color": "#060a14",
+  "categories": ["education", "utilities", "productivity"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/assets/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

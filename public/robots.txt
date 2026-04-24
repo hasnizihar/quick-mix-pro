@@ -1,0 +1,11 @@
+# QuickMix Pro - robots.txt
+# https://quickmixpro.app/
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://quickmixpro.app/sitemap.xml
+
+# Disallow internal assets
+Disallow: /assets/
