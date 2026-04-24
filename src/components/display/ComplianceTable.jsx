@@ -12,8 +12,8 @@ export default function ComplianceTable({ checks }) {
           <div key={i} className="flex items-center justify-between py-2.5 px-4 rounded-xl glass-subtle transition-all hover:bg-white/[0.03]">
             <span className="text-xs text-slate-400">{check.item}</span>
             <div className="flex items-center gap-3">
-              <span className="text-[10px] text-slate-500 font-mono">{check.required}</span>
               <span className="text-[10px] text-slate-500 font-mono">{typeof check.provided === 'number' ? check.provided.toFixed(2) : check.provided}</span>
+              <span className="text-[10px] text-slate-500 font-mono">{check.required}</span>
               <div className={`w-5 h-5 rounded-lg flex items-center justify-center ${
                 check.pass ? 'bg-emerald-500/15 border border-emerald-500/20' : 'bg-red-500/15 border border-red-500/20'
               }`}>

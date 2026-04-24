@@ -1,8 +1,17 @@
-# BRE MIX Design
+# Quick Mix Pro
 
-Welcome to the **BRE MIX Design** web application! This project is a modern, high-performance, and visually engaging single-page application built using the latest web development tooling. It is specifically designed to provide a rich user experience utilizing advanced animations, 3D graphics, robust form handling, and comprehensive data visualization.
+Welcome to the **Quick Mix Pro** web application! This project is a modern, high-performance, and visually engaging single-page application built using the latest web development tooling. It is specifically designed to provide a rich user experience utilizing advanced animations, 3D graphics, robust form handling, and comprehensive data visualization.
 
 ---
+<div align="center">
+  <a href="https://quickmixpro.vercel.app">
+    <img src="public/assets/img/image.png" alt="Quick Mix Pro" width="80%" />
+  </a>
+
+  <br />
+  
+  <h3><strong><a href="https://quickmixpro.vercel.app">🌐 Live Demo: quickmixpro.vercel.app</a></strong></h3>
+</div>
 
 ## 🚀 Features & Capabilities
 

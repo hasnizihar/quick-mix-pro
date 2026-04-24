@@ -1,11 +1,11 @@
 # QuickMix Pro - robots.txt
-# https://quickmixpro.app/
+# https://quickmixpro.vercel.app/
 
 User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://quickmixpro.app/sitemap.xml
+Sitemap: https://quickmixpro.vercel.app/sitemap.xml
 
 # Disallow internal assets
 Disallow: /assets/

@@ -153,7 +153,7 @@ function AppShell() {
         <FluidBackground />
       </div>
 
-      <main className="relative z-10 flex-1 flex flex-col">
+      <main className="relative z-10 flex-1 flex flex-col pb-20 md:pb-0">
         {currentPage === 'home' && <HomePage onNavigate={navigate} />}
         {currentPage === 'design' && <DesignView />}
         {currentPage === 'about' && <AboutPage onNavigate={navigate} />}
